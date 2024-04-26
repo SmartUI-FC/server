@@ -1,0 +1,3 @@
+[submodule "ui_scorer"]
+	path = ui_scorer
+	url = git@github.com:SmartUI-FC/ui_scorer.git
