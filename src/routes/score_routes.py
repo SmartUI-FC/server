@@ -1,7 +1,6 @@
 from flask import Blueprint, jsonify, request
 from src.utils.scorer import scorer
-
-import traceback
+from src.models.ui_score import UiScore
 
 main = Blueprint('score_blueprint', __name__)
 
@@ -11,5 +10,6 @@ def index():
 
 @main.route('/scoreUi', methods=['POST'])
 def scoreUi():
-    score = scorer.score("ui_scorer/logo.png")
-    return (score.__dict__), 200
+    score_model = UiScore(scorer.score("ui_scorer/logo.png"))
+    score_json = score_model.to_json()
+    return score_json, 200
