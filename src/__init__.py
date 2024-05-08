@@ -1,7 +1,7 @@
 from flask import Flask
 
 # Routes
-from .routes import ScoreRoutes
+from .routes import score_routes
 
 app = Flask(__name__)
 
@@ -10,6 +10,6 @@ def init_app(config):
     app.config.from_object(config)
 
     # Blueprints
-    app.register_blueprint(ScoreRoutes.main, url_prefix='/')
+    app.register_blueprint(score_routes.main, url_prefix='/')
 
     return app
