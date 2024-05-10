@@ -19,7 +19,9 @@ class UiScore:
             
             json['modular_scores'].append({
                 'score': modular_score.score,
+                'name': modular_score.name,
                 'warnings': warnings 
             })
+
 
         return json
