@@ -29,6 +29,7 @@ docutils==0.16
 fastapi==0.110.3
 filelock==3.14.0
 Flask==3.0.3
+Flask-Cors==4.0.1
 flatbuffers==24.3.25
 fonttools==4.51.0
 frozenlist==1.4.1
@@ -41,7 +42,6 @@ google-cloud-storage==2.16.0
 google-crc32c==1.5.0
 google-resumable-media==2.7.0
 googleapis-common-protos==1.63.0
-Gunicorn==22.0.0
 GPUtil==1.4.0
 gunicorn==22.0.0
 h11==0.14.0
