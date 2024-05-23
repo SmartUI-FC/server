@@ -5,7 +5,6 @@ from flask_cors import CORS
 from .routes import score_routes
 
 app = Flask(__name__)
-cors = CORS(app)
 
 def init_app(config):
     # Configuration
@@ -13,5 +12,7 @@ def init_app(config):
 
     # Blueprints
     app.register_blueprint(score_routes.main, url_prefix='/')
+
+    cors = CORS(app, resources={r"/*": {"origins": "*"}})
 
     return app
